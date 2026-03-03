@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet" />
+  <title>
+    Himanshu Minj | Creative Photographer & Web Designer in Bhopal
+  </title>
+</head>
+
+<body>
+  <!-- Header & Navbar -->
+  <header>
+    <nav>
+      <div class="logo">
+        <div class="logo-img">
+          <img src="./assets/gir-p.webp" alt="logo" />
+        </div>
+        <h3>himanshu minj</h3>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#Work" title="Work">Work</a></li>
+        <li><a href="#Shop" title="Shop">Shop</a></li>
+        <li><a href="#Resources" title="Resources">Resources</a></li>
+        <li><a href="#Contact" title="Contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" onclick="toggleMenu()">
+        <div class="custom-menu">
+          <div class="menu-dot"></div>
+          <div class="menu-dot"></div>
+          <div class="menu-dot"></div>
+        </div>
+      </div>
+    </nav>
+
+  <!-- Landing means Hero Page -->
+    <section class="landing-page">
+      <div class="containers">
+        <div class="container-1">
+          <div class="available">
+            <div class="green-dot"></div>
+            <h5>Available for inquires</h5>
+          </div>
+          <div class="designation">
+            <h1><span>Creative</span><br />architect</h1>
+          </div>
+          <div class="tagline">
+            <h3>The new creative era ✌</h3>
+          </div>
+          <div class="bio">
+            <p>
+              hello, I’m <span>Himanshu</span> — a multimedia artist <br />
+              based out of <span>Bhopal, India.</span>
+            </p>
+            <p>Crafting visual stories through photo, film, and design.</p>
+          </div>
+          <div class="message-button" id="message-button">
+            <div class="message-img">
+              <img src="./assets/CDP 3.jpg" alt="" />
+            </div>
+            <div class="message-text">
+              <h3><span id="smile">+ 😊</span>Connect with me</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="container-2">
+          <div class="photo-stack">
+            <img src="./images/Himan@3.webp" class="photo p1" />
+            <img src="./images/Himan@2.webp" class="photo p2" />
+            <img src="./images/himan@5.webp" class="photo p3" />
+            <img src="./images/himan@4.webp" class="photo p4" />
+            <img src="./images/himan@1.webp" class="photo p5" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr />
+
+
+  <!-- Here projects photo and video -->
+    <section class="projects-page">
+      <!-- <div class="carousel-container">
+            <div class="carousel-track">
+              <div class="card">item1</div>
+              <div class="card">item2</div>
+              <div class="card">item3</div>
+              <div class="card">item4</div>
+              <div class="card">item1</div>
+              <div class="card">item2</div>
+              <div class="card">item3</div>
+              <div class="card">item4</div>
+            </div>
+        </div> -->
+
+      <div class="project-title">
+        <h1>Latest Projects</h1>
+      </div>
+
+      <div class="project-container">
+
+        <div class="container" id="container">
+          <div class="textcontainer" id="textcontainer">
+            <h2>Photo/Video</h2>
+          </div>
+          <div class="desc-container" id="desc-container">
+            <div class="view-project">
+              <i class="ri-arrow-right-up-long-line"></i>
+              <h3>view project</h3>
+            </div>
+          </div>
+          <img src="./images/sushi232 (1).webp" class="bg-bottom" alt="">
+        </div>
+
+        <div class="container" id="container">
+          <div class="textcontainer" id="textcontainer">
+            <h2>Photo/Video</h2>
+          </div>
+          <div class="desc-container">
+            <div class="view-project">
+              <i class="ri-arrow-right-up-long-line"></i>
+              <h3>view project</h3>
+            </div>
+          </div>
+          <img src="./projects/10.webp" class="bg-center" alt="">
+        </div>
+
+        <div class="container" id="container">
+          <div class="textcontainer" id="textcontainer">
+            <h2>Photo/Video</h2>
+          </div>
+          <div class="desc-container">
+            <div class="view-project">
+              <i class="ri-arrow-right-up-long-line"></i>
+              <h3>view project</h3>
+            </div>
+          </div>
+          <img src="./projects/Floral-1-1.webp" alt="">
+        </div>
+
+        <div class="container" id="container">
+          <div class="textcontainer" id="textcontainer">
+            <h2>Photo/Video</h2>
+          </div>
+          <div class="desc-container">
+            <div class="view-project">
+              <i class="ri-arrow-right-up-long-line"></i>
+              <h3>view project</h3>
+            </div>
+          </div>
+          <img src="./images/A place to Rejoice Pool.webp" alt="">
+        </div>
+      </div>
+
+      <div class="view-all-project">
+        <h2>view all projects</h2>
+        <i class="ri-arrow-right-up-long-line"></i>
+        </i>
+      </div>
+
+    </section>
+
+    <hr>
+
+    <!-- My skills and Software i use -->
+    <section class="service-container">
+      <div class="services">
+        <div class="service-heading">
+          <h1>Services designed <br><span>to shape your story.</span></h1>
+        </div>
+        <div class="toolbox">
+          <h2>My creative tool box</h2>
+          <div class="toolbox-icons">
+            <div class="icon"><img src="./assets/photoshop.png" alt="photoshop"></div>
+            <div class="icon"><img src="./assets/premiere-pro.png" alt="premiere-pro"></div>
+            <div class="icon"><img src="./assets/after-effects.png" alt="after-effects"></div>
+            <div class="icon"><img src="./assets/html.png" alt="html"></div>
+            <div class="icon"><img src="./assets/css-3.png" alt="css3"></div>
+            <div class="icon"><img src="./assets/java-script.png" alt="java-script"></div>
+            <div class="icon"><img src="./assets/atom.png" alt="react"></div>
+          </div>
+        </div>
+        <div class="skills">
+          <h3>End-to-end visual storytelling — direction, video, photo, color, sound & design.</h3>
+        </div>
+      </div>
+
+      <div class="services-2">
+        <div class="service-2-video">
+          <video loop controls playsinline src="./video/Sunglasses Ads Comp.mp4"></video>
+        </div>
+      </div>
+    </section>
+
+    <hr>
+
+    <!-- My bio data and biography -->
+    <section class="bio-2">
+      <div class="bio-title">
+        <h1>A fresh perspective on visual storytelling.</h1>
+      </div>
+      <div class="bio-data">
+        <div class="biography">
+          <div class="bio-image">
+            <img src="./assets/gir-p.webp" alt="profie-picture">
+          </div>
+          <div class="bio-info">
+            <h2>himanshu minj</h2>
+            <p>photographer, filmmaker and creative</p>
+          </div>
+        </div>
+        <div class="biography-desc">
+          <p> I didn’t start with trends — I started with curiosity.</p>
+          
+          <p>Over time, that curiosity turned into a visual language shaped by light, movement, and rhythm. Photography
+          taught me precision. Filmmaking taught me emotion. Creative direction taught me purpose.</p>
+
+          <p>I work across images, motion, and sound to build stories that feel intentional, not accidental.</p>
+
+          <p>A modern creative mindset means evolving constantly — adapting formats, breaking patterns, and finding clarity
+          in chaos.</p>
+
+          <p>Whether it’s a single frame or a full campaign, my focus stays the same: create work that holds attention,
+          feels crafted, and leaves an impression after the scroll ends.</p>
+
+          <p>Because visuals aren’t just seen — they’re felt.</p>
+        </div>
+      </div>
+
+    </section>
+
+    <hr>
+
+    <div class="ques-ans">
+      <div class="ques-ans-container">
+        <h1>Everything you need to know.</h1>
+        <div class="questions">
+          <div class="question-conatiner">
+              <div class="question-text">
+                <h3>01</h3>
+                <h3>What services do you offer?</h3>
+              </div>
+              <a href="/"><i class="ri-add-line"></i></a> 
+          </div>
+
+          <div class="question-conatiner">
+              <div class="question-text">
+                <h3>02</h3>
+                <h3>Do you work with brands or individuals?</h3>
+              </div>
+              <a href="/"><i class="ri-add-line"></i></a> 
+          </div>
+
+          <div class="question-conatiner">
+              <div class="question-text">
+                <h3>03</h3>
+                <h3>What makes your work different?</h3>
+              </div>
+              <a href="/"><i class="ri-add-line"></i></a> 
+          </div>
+
+          <div class="question-conatiner">
+              <div class="question-text">
+                <h3>04</h3>
+                <h3>Both — from full campaigns to focused creative roles.</h3>
+              </div>
+              <a href="/"><i class="ri-add-line"></i></a> 
+          </div>
+
+          <div class="question-conatiner">
+              <div class="question-text">
+                <h3>05</h3>
+                <h3>Are your projects custom or template-based?</h3>
+              </div>
+              <a href="/"><i class="ri-add-line"></i></a> 
+          </div>
+          
+        </div>
+      </div>
+      <div class="follow-us">
+        <div class="follow-details">
+          <div class="follow-profile">
+          <img src="./assets/CDP 3.jpg" alt="">
+        </div>
+
+        <div class="follow-us-title">
+          <h2>Have a follow-up question?<br> Send me an email!</h2>
+        </div>
+
+        <div class="follow-us-desc">
+          <p>Discover how I work and how I help bring creative ideas to life for you and your business.</p>
+        </div>
+
+        <div class="email-me">
+          <i class="ri-mail-line"></i>
+          <a href="">Email Me</a>
+        </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="footer-details">
+        <h1 class="headline">
+        Let’s <span id="word">visualize</span><br>
+        <span id="word-grey">incredible work together.</span>
+        </h1>
+
+        <div class="footer-contact">
+          <div class="footer-email">
+            <h2>Email</h2>
+            <h3>codebyheman@gmail.com</h3>
+          </div>
+          <div class="footer-social">
+            <h2>Social</h2>
+            <div class="social-icons">
+              <div class="social-icon">
+              <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+            <div class="social-icon">
+              <a href="#"><i class="ri-instagram-fill"></i></a>
+            </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-services">
+          <div class="footer-service">
+            <h5>Based in Bhopal, India</h5>
+            <h5>Terms of service</h5>
+            <h5>Privacy Policy</h5>
+          </div>
+          <div class="footer-copyright">
+            <h5>&copy; 2026 codebyheman</h5>
+          </div>
+        </div>    
+
+        <div class="footer-logo-text">
+          <p>HEMAN</p>
+      </div>
+      </div>
+      
+    </div>
+
+  </header>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
